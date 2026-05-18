@@ -1,0 +1,20 @@
+[alias]
+t = "test"
+tc = "test -- --include-ignored"
+c = "clippy --all-targets -- -D warnings"
+f = "fmt --all"
+build-wasm = "build --target wasm32-unknown-emscripten --release"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[target.wasm32-unknown-emscripten]
+rustflags = ["-C", "target-feature=+atomics,+bulk-memory"]

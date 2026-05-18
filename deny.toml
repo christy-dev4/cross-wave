@@ -1,0 +1,27 @@
+[graph]
+targets = [
+    { triple = "wasm32-unknown-emscripten" },
+]
+
+[advisories]
+vulnerability = "deny"
+unmaintained = "warn"
+unsound = "deny"
+notice = "warn"
+ignore = []
+
+[licenses]
+unlicensed = "deny"
+allow = ["MIT", "Apache-2.0", "Unicode-3.0"]
+confidence = 0.8
+copyleft = "deny"
+default = "deny"
+
+[bans]
+multiple-versions = "deny"
+wildcards = "deny"
+highlight = "all"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

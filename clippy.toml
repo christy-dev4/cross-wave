@@ -1,0 +1,7 @@
+msrv = "1.81"
+allow-dbg-in-tests = true
+allow-one-hash-in-raw-strings = true
+allow-print-in-tests = true
+doc-valid-idents = ["LayerZero", "USDC", "Arbitrum", "Stylus"]
+too-many-arguments-threshold = 7
+type-complexity-threshold = 8
